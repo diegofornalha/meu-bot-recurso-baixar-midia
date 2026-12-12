@@ -1,0 +1,7 @@
+{
+  "id": "baixar-midia",
+  "api": 1,
+  "rotulo": "Baixar vídeo e áudio no Navegador",
+  "descricao": "Põe um ⬇ na barra do Navegador quando a página carrega um vídeo ou um áudio, e baixa para a pasta Downloads com o seu login no site. Vídeo protegido por DRM e transmissão ao vivo não são baixados.",
+  "versao": "0.1.0"
+}

@@ -1,0 +1,9 @@
+/* Baixar mídia: a lista que o ⬇ abre no menu da barra do Navegador. As cores e os botões são os do app. */
+.nav-menu .baixar-midia-lista { display: flex; flex-direction: column; gap: 8px; max-height: 50vh; overflow-y: auto; }
+.nav-menu .baixar-midia-item { display: flex; align-items: center; gap: 8px; }
+.nav-menu .baixar-midia-item .btn { flex: none; }
+.nav-menu .baixar-midia-texto { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.nav-menu .baixar-midia-nome { font-size: 13px; color: var(--fg); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.nav-menu .baixar-midia-det { overflow-wrap: anywhere; }
+.nav-menu .baixar-midia-barra { height: 3px; border-radius: 2px; background: var(--line); overflow: hidden; }
+.nav-menu .baixar-midia-barra > span { display: block; height: 100%; background: var(--accent); }
