@@ -32,7 +32,7 @@ codigo/baixar-core.ts o download: arquivo direto e HLS, com cancelamento e as re
 codigo/visao.ts       o que cada linha da lista diz (puro)
 codigo/comum.ts       o que os dois lados combinam: canais e formatos
 codigo/estilo.css     o estilo da lista
-contrato/             cópia dos dois arquivos de tipos do core (api 1), para o `tsc` daqui
+contrato/             cópia dos dois arquivos de tipos do core, para o `tsc` daqui (este recurso usa a api 1)
 tests/                node --test
 ```
 
